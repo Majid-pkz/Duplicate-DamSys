@@ -1,0 +1,3 @@
+javac DamSystem/tool/*.java
+java  DamSystem.tool.GenerateAst DamSystem
+javac DamSystem/*.java
